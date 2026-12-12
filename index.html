@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jal Seva Web 2 | Home</title>
+
+ 
+  <link rel="stylesheet" href="style.css">
+
+ 
+  <style>
+   
+    body {
+      background-color: #0f4a3c;
+      background-image: url("waterfall.jpg");
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-attachment: fixed;
+    }
+    .welcome h2 { color: #00796b; }
+    .hero { text-align: center; }
+  </style>
+
+  
+  <script src="script.js" defer></script>
+
+
+  <script>
+    function welcomeMsg() {
+      let visitor = prompt("What is your name?");
+      if (visitor) {
+        alert("Welcome " + visitor + "! Every drop counts.");
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <header>
+    <h1>Jal Seva</h1>
+    <p>Clean water, safe sanitation and a helping hand</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="sanitation.html">Sanitation</a></li>
+      <li><a href="conservation.html">Conservation</a></li>
+      <li><a href="volunteer.html">Volunteer Registration</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <main>
+      <section class="welcome hero">
+        <img src="drop.svg" alt="Water drop" class="drop-icon">
+        <h2>Welcome to Jal Seva</h2>
+        <!-- Inline CSS (Expt 4): paragraph colour red -->
+        <p style="color: red;">Only about 3% of the water on Earth is fresh water, and most of it is locked in ice.</p>
+        <p>
+          Water is written as H<sub>2</sub>O. It is <strong>essential for life</strong>,
+          yet <em>millions of people</em> still lack safe drinking water.
+          We can <mark>save water</mark>, keep it <b>clean</b> and <i>help others</i>.
+          <br>Old idea: <del>water will never run out</del> &nbsp; New idea: <ins>water must be saved</ins>.
+          <br><small>Earth's surface is about 71% water; 10<sup>3</sup> litres make 1 cubic metre.</small>
+        </p>
+        <!-- Inline JavaScript -->
+        <button onclick="alert('Thank you for visiting Jal Seva!')">Say Hello (Inline JS)</button>
+        <button onclick="welcomeMsg()">Greet Me (Internal JS)</button>
+        <button id="externalButton">Date &amp; Time (External JS)</button>
+      </section>
+
+      <section>
+        <h2>What We Do</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Sanitation</h3>
+            <p>Toilets, hand washing and clean surroundings for better health.</p>
+            <a href="sanitation.html">Read more</a>
+          </article>
+          <article class="card">
+            <h3>Conservation</h3>
+            <p>Simple habits at home that save thousands of litres every year.</p>
+            <a href="conservation.html">Read more</a>
+          </article>
+          <article class="card">
+            <h3>Volunteering</h3>
+            <p>Join clean-up drives, awareness camps and rainwater projects.</p>
+            <a href="volunteer.html">Join now</a>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>Our Goals</h2>
+        <ol>
+          <li>Safe drinking water for every home</li>
+          <li>A toilet and hand washing station in every school</li>
+          <li>Rainwater harvesting in every housing society</li>
+        </ol>
+        <h3>Key Terms</h3>
+        <dl>
+          <dt>Sanitation</dt>
+          <dd>Safe handling and disposal of human waste and waste water.</dd>
+          <dt>Conservation</dt>
+          <dd>Using water carefully so that it is not wasted.</dd>
+        </dl>
+      </section>
+    </main>
+
+    <aside>
+      <h3>Did you know?</h3>
+      <ul>
+        <li>A dripping tap can waste up to 15 litres a day.</li>
+        <li>Washing hands with soap reduces diarrhoea cases a lot.</li>
+        <li>22 March is World Water Day.</li>
+      </ul>
+      <h3>Useful Links</h3>
+      
+    </aside>
+  </div>
+
+ 
+  <div class="name-strip">Made by Arpit Kamtekar and Om Patel</div>
+
+</body>
+</html>
