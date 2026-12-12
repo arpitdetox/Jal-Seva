@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jal Seva Web 2 | Volunteer Registration</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Page background: realistic waterfall photo (keep waterfall.jpg in this folder) */
+    body {
+      background-color: #0f4a3c;
+      background-image: url("waterfall.jpg");
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-attachment: fixed;
+    }
+    /* Internal CSS */
+    main h2 { color: #c62828; border-color: #c62828; }
+  </style>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <h1>Volunteer Registration</h1>
+    <p>Give your time, change a community</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sanitation.html">Sanitation</a></li>
+      <li><a href="conservation.html">Conservation</a></li>
+      <li><a href="volunteer.html" class="active">Volunteer Registration</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <main>
+      <section>
+        <h2>Register as a Volunteer</h2>
+        <p style="color: red;">Fields marked * are required.</p>
+
+        <!-- Form with many element types (Expt 3) -->
+        <form id="regForm" onsubmit="return validateForm()">
+          <fieldset>
+            <legend>Personal Details</legend>
+            <div class="form-row">
+              <label class="title" for="fullname">Full Name *</label>
+              <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
+            </div>
+            <div class="form-row">
+              <label class="title" for="email">Email *</label>
+              <input type="email" id="email" name="email" placeholder="name@example.com" required>
+            </div>
+            <div class="form-row">
+              <label class="title" for="phone">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" placeholder="10 digit number" required>
+            </div>
+            <div class="form-row">
+              <label class="title" for="password">Create Password *</label>
+              <input type="password" id="password" name="password" required>
+            </div>
+            <div class="form-row">
+              <label class="title" for="dob">Date of Birth</label>
+              <input type="date" id="dob" name="dob">
+            </div>
+            <div class="form-row">
+              <label class="title" for="age">Age</label>
+              <input type="number" id="age" name="age" min="15" max="80">
+            </div>
+            <div class="form-row">
+              <span class="title"><b>Gender</b></span>
+              <input type="radio" id="male" name="gender" value="Male"><label for="male">Male</label>
+              <input type="radio" id="female" name="gender" value="Female"><label for="female">Female</label>
+              <input type="radio" id="other" name="gender" value="Other"><label for="other">Other</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Volunteering Details</legend>
+            <div class="form-row">
+              <span class="title"><b>Areas of Interest *</b></span>
+              <input type="checkbox" id="a1" name="area" value="Sanitation"><label for="a1">Sanitation drives</label><br>
+              <input type="checkbox" id="a2" name="area" value="Conservation"><label for="a2">Water conservation</label><br>
+              <input type="checkbox" id="a3" name="area" value="Awareness"><label for="a3">Awareness camps</label><br>
+              <input type="checkbox" id="a4" name="area" value="Rainwater"><label for="a4">Rainwater harvesting</label>
+            </div>
+            <div class="form-row">
+              <label class="title" for="city">City</label>
+              <select id="city" name="city">
+                <option value="Mumbai">Mumbai</option>
+                <option value="Pune">Pune</option>
+                <option value="Thane">Thane</option>
+                <option value="Nashik">Nashik</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label class="title" for="hours">Hours per week</label>
+              <input type="range" id="hours" name="hours" min="1" max="20" value="5" oninput="showHours(this.value)">
+              <span id="hoursValue">5 hrs/week</span>
+            </div>
+            <div class="form-row">
+              <label class="title" for="idproof">Upload ID Proof</label>
+              <input type="file" id="idproof" name="idproof">
+            </div>
+            <div class="form-row">
+              <label class="title" for="reason">Why do you want to volunteer?</label>
+              <textarea id="reason" name="reason" rows="4" cols="50"></textarea>
+            </div>
+          </fieldset>
+
+          <input type="submit" value="Register">
+          <input type="reset" value="Clear Form">
+        </form>
+      </section>
+    </main>
+
+    <aside>
+      <h3>Upcoming Drives</h3>
+      <table>
+        <tr><th>Event</th><th>Date</th></tr>
+        <tr><td>Beach clean-up</td><td>10 Jan</td></tr>
+        <tr><td>School hygiene camp</td><td>24 Jan</td></tr>
+        <tr><td>Rainwater workshop</td><td>7 Feb</td></tr>
+      </table>
+      <p>Questions? <a href="mailto:info@jalseva.org">info@jalseva.org</a></p>
+    </aside>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Jal Seva &nbsp;|&nbsp; Today: <span id="dateTime"></span></p>
+  </footer>
+  <div class="name-strip">Made by Arpit Kamtekar and Om Patel</div>
+
+</body>
+</html>

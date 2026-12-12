@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jal Seva Web 2 | Sanitation</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    
+    body {
+      background-color: #0f4a3c;
+      background-image: url("waterfall.jpg");
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-attachment: fixed;
+    }
+   
+    main h2 { color: #6a1b9a; }
+  </style>
+  <script src="script.js" defer></script>
+  <script>
+    function handWashTip() {
+      alert("Wash your hands with soap for at least 20 seconds!");
+    }
+  </script>
+</head>
+<body>
+
+  <header>
+    <h1>Sanitation</h1>
+    <p>Clean surroundings, healthy lives</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sanitation.html" class="active">Sanitation</a></li>
+      <li><a href="conservation.html">Conservation</a></li>
+      <li><a href="volunteer.html">Volunteer Registration</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <main>
+      <section>
+        <h2>What is Sanitation?</h2>
+        <p style="color: red;">Poor sanitation spreads diseases like cholera, typhoid and diarrhoea.</p>
+        <p><strong>Sanitation</strong> means providing toilets, removing waste safely and keeping water sources
+          <em>free from dirt</em>. Good sanitation protects <u>children</u> the most.</p>
+        <figure>
+          <img src="drop.svg" alt="Clean water drop" width="200" height="200">
+          <figcaption>Clean water starts with clean surroundings.</figcaption>
+        </figure>
+      </section>
+
+      <section>
+        <h2>Good Hygiene Habits</h2>
+        <div class="cards">
+          <article class="card rotate"><h3>Wash Hands</h3><p>Before eating and after using the toilet.</p></article>
+          <article class="card rotate"><h3>Use Toilets</h3><p>Never defecate in the open.</p></article>
+          <article class="card rotate"><h3>Cover Water</h3><p>Keep stored drinking water covered.</p></article>
+        </div>
+        <button onclick="handWashTip()">Hand Washing Tip</button>
+      </section>
+
+      <section>
+        <h2>Diseases from Unsafe Water</h2>
+        <table>
+          <caption>Common water-borne diseases</caption>
+          <tr><th>Disease</th><th>Cause</th><th>Prevention</th></tr>
+          <tr><td>Cholera</td><td>Bacteria</td><td rowspan="2">Boil water, wash hands</td></tr>
+          <tr><td>Typhoid</td><td>Bacteria</td></tr>
+          <tr><td>Hepatitis A</td><td>Virus</td><td>Vaccination, clean food</td></tr>
+          <tr><td colspan="3"><b>Note:</b> All can be reduced with safe toilets and clean water.</td></tr>
+        </table>
+      </section>
+
+      <section>
+        <h2>Watch &amp; Listen</h2>
+        
+        <video width="640" controls preload="metadata">
+          <source src="waterfall_video.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <p>Rain sound:</p>
+        <audio controls>
+          <source src="rain.mp3" type="audio/mpeg">
+          Your browser does not support the audio tag.
+        </audio>
+      </section>
+    </main>
+
+    <aside>
+      <h3>Steps to Safe Sanitation</h3>
+      <ol>
+        <li>Build and use toilets</li>
+        <li>Separate wet and dry waste</li>
+        <li>Clean drains regularly</li>
+        <li>Treat waste water</li>
+      </ol>
+      <p><a href="conservation.html">Next: Conservation</a></p>
+    </aside>
+  </div>
+
+  
+  <div class="name-strip">Made by Arpit Kamtekar and Om Patel</div>
+
+</body>
+</html>
